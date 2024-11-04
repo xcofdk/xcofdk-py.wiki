@@ -1,6 +1,6 @@
 <!-- ---------------------------------------------------------------------------
 File        : Home.md
-Last update : 2024.10.30
+Last update : 2024.11.04
 Copyright   : ©fasabm 2024 XCOFDK. All Rights Reserved.
 ------------------------------------------------------------------------------->
 
@@ -9,13 +9,13 @@ Copyright   : ©fasabm 2024 XCOFDK. All Rights Reserved.
 
 Wiki content of [XCOFDK for Python](https://github.com/xcofdk/xcofdk-py/):
 
-- [1. Introduction](./1.-Introduction.md) <br>
+- [[1. Introduction|1.-Introduction.md]] <br>
   overview of the framework,
-- [2. Quick Start](./2.-Quick-Start.md) <br>
+- [[2. Quick Start|2.-Quick-Start.md]] <br>
   how-to on general working with the framework,
-- [3. API Documentation](./3.-API-Documentation.md) <br>
+- [[3. API Documentation|3.-API-Documentation.md]] <br>
   source code documentation of framework's API,
-- [4. At a Glance](./4.-At-a-Glance.md) <br>
+- [[4. At a Glance|4.-At-a-Glance.md]] <br>
   brief presentation of framework's basic features.
 
 
