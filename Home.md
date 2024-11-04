@@ -9,13 +9,13 @@ Copyright   : ©fasabm 2024 XCOFDK. All Rights Reserved.
 
 Wiki content of [XCOFDK for Python](https://github.com/xcofdk/xcofdk-py/):
 
-- [[1. Introduction|1.-Introduction.md]] <br>
+- [[1. Introduction|1.-Introduction]] <br>
   overview of the framework,
-- [[2. Quick Start|2.-Quick-Start.md]] <br>
+- [[2. Quick Start|2.-Quick-Start]] <br>
   how-to on general working with the framework,
-- [[3. API Documentation|3.-API-Documentation.md]] <br>
+- [[3. API Documentation|3.-API-Documentation]] <br>
   source code documentation of framework's API,
-- [[4. At a Glance|4.-At-a-Glance.md]] <br>
+- [[4. At a Glance|4.-At-a-Glance]] <br>
   brief presentation of framework's basic features.
 
 
@@ -26,8 +26,8 @@ Wiki content of [XCOFDK for Python](https://github.com/xcofdk/xcofdk-py/):
 
 ---
 
-[\[Top\]](#welcome-to-xcofdk-py-wiki) [\[Home\]](./Home.md) [\[Next\]](./1.-Introduction.md) - 
-[\[1. Introduction\]](./1.-Introduction.md) 
-[\[2. Quick Start\]](./2.-Quick-Start.md) 
-[\[3. API Documentation\]](./3.-API-Documentation.md) 
-[\[4. At a Glance\]](./4.-At-a-Glance.md)
+[\[Top\]](#welcome-to-xcofdk-py-wiki) [\[Home\]](Home) [\[Next\]](1.-Introduction) - 
+[\[1. Introduction\]](1.-Introduction) 
+[\[2. Quick Start\]](2.-Quick-Start) 
+[\[3. API Documentation\]](3.-API-Documentation) 
+[\[4. At a Glance\]](4.-At-a-Glance)
