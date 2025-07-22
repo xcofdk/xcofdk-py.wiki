@@ -1,6 +1,6 @@
 <!-- ---------------------------------------------------------------------------
 File        : Home.md
-Last update : 2025.06.12
+Last update : 2025.07.26
 Version     : XCOFDK v3.0
 Copyright   : ©fasabm 2024-2025 XCOFDK. All Rights Reserved.
 ------------------------------------------------------------------------------->
@@ -17,7 +17,7 @@ Wiki content of [XCOFDK for Python](https://github.com/xcofdk/xcofdk-py/):
 - [3. Architecture](3.-Architecture) <br>
   the architecture and subsystems of XCOFDK,
 - [4. At a Glance](4.-At-a-Glance) <br>
-  brief presentation of framework's basic features,
+  presentation of framework's basic features,
 - [5. Error Handling](5.-Error-Handling) <br>
   error handling mechanism as part of framework's LC management,
 - [6. API Documentation](6.-API-Documentation) <br>
