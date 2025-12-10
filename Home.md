@@ -1,7 +1,7 @@
 <!-- ---------------------------------------------------------------------------
 File        : Home.md
-Last update : 2025.09.25
-Version     : XCOFDK v3.1
+Last update : 2025.12.10
+Version     : XCOFDK v3.2
 Copyright   : ©fasabm 2024-2025 XCOFDK. All Rights Reserved.
 ------------------------------------------------------------------------------->
 
@@ -22,9 +22,7 @@ Wiki content of [XCOFDK for Python](https://github.com/xcofdk/xcofdk-py/):
   error handling mechanism as part of framework's LC management,
 - [6. Basic Examples](6.-Basic-Examples) <br>
   examples representing real-world applications using framework's basic features,
-- [7. Advanced Examples](7.-Advanced-Examples) <br>
-  examples delving deeper into details advanced applications may benefit from,
-- [8. Glossary](8.-Glossary) <br>
+- [7. Glossary](7.-Glossary) <br>
   short description of used terms.
 
 
@@ -42,5 +40,4 @@ Wiki content of [XCOFDK for Python](https://github.com/xcofdk/xcofdk-py/):
 [\[4. API Overview\]](4.-API-Overview)
 [\[5. Error Handling\]](5.-Error-Handling)
 [\[6. Basic Examples\]](6.-Basic-Examples)
-[\[7. Advanced Examples\]](7.-Advanced-Examples)
-[\[8. Glossary\]](8.-Glossary)
+[\[7. Glossary\]](7.-Glossary)
