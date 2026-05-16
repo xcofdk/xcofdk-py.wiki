@@ -1,9 +1,9 @@
 <!-- ---------------------------------------------------------------------------
 File        : _Footer_.md
-Last update : 2025.05.25
-Version     : XCOFDK v3.2
-Copyright   : ©fasabm 2024-2025 XCOFDK. All Rights Reserved.
+Last update : 2026.05.11
+Version     : xcofdk v4.0
+Copyright   : 2023-2026 Farzad Safa, All Rights Reserved.
 ------------------------------------------------------------------------------->
 
 
-©fasabm 2024-2025 XCOFDK. All Rights Reserved.
+Copyright(c) 2023-2026 Farzad Safa, All Rights Reserved.

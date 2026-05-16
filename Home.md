@@ -1,8 +1,8 @@
 <!-- ---------------------------------------------------------------------------
 File        : Home.md
-Last update : 2025.12.10
-Version     : XCOFDK v3.2
-Copyright   : ©fasabm 2024-2025 XCOFDK. All Rights Reserved.
+Last update : 2026.05.11
+Version     : xcofdk v4.0
+Copyright   : ©fasabm 2024-2026 XCOFDK. All Rights Reserved.
 ------------------------------------------------------------------------------->
 
 
@@ -14,15 +14,13 @@ Wiki content of [XCOFDK for Python](https://github.com/xcofdk/xcofdk-py/):
   overview of the framework,
 - [2. Quick Start](2.-Quick-Start) <br>
   how-to on general working with the framework,
-- [3. Architecture](3.-Architecture) <br>
+- [3. Architecture](3.-Architectu5re) <br>
   the architecture and subsystems of XCOFDK,
 - [4. API Overview](4.-API-Overview) <br>
   presentation of framework's API and basic features,
-- [5. Error Handling](5.-Error-Handling) <br>
-  error handling mechanism as part of framework's LC management,
-- [6. Basic Examples](6.-Basic-Examples) <br>
+- [5. Basic Examples](5.-Basic-Examples) <br>
   examples representing real-world applications using framework's basic features,
-- [7. Glossary](7.-Glossary) <br>
+- [6. Glossary](6.-Glossary) <br>
   short description of used terms.
 
 
@@ -38,6 +36,5 @@ Wiki content of [XCOFDK for Python](https://github.com/xcofdk/xcofdk-py/):
 [\[2. Quick Start\]](2.-Quick-Start) 
 [\[3. Architecture\]](3.-Architecture)
 [\[4. API Overview\]](4.-API-Overview)
-[\[5. Error Handling\]](5.-Error-Handling)
-[\[6. Basic Examples\]](6.-Basic-Examples)
-[\[7. Glossary\]](7.-Glossary)
+[\[5. Basic Examples\]](5.-Basic-Examples)
+[\[6. Glossary\]](6.-Glossary)
